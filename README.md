@@ -4,6 +4,8 @@
 ![Reward](https://make.fun/badge/best-fishing-game-20261213-1200/hklkalok/lantern-tide-fishing/reward.svg)
 ![Competition](https://make.fun/badge/best-fishing-game-20261213-1200.svg)
 
+Entered in [Best Fishing Game](https://make.fun/bounty/best-fishing-game-20261213-1200) on make.fun.
+
 You keep the lantern pier of a small harbour. One day runs dawn to night,
 sixteen casts long. Catch fish, log all twelve species, sell the crate at
 the market stall, buy better gear, and close the day with the most
